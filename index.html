@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renjima B L | Software Test Engineer Portfolio</title>
+    <meta name="description"
+        content="Professional portfolio of Renjima B L, an MCA graduate and trained Software Test Engineer specializing in Manual Testing, API Testing, SQL, Postman, Selenium, and Jira.">
+    <meta name="keywords"
+        content="Software Test Engineer, QA Tester, Manual Testing, API Testing, SQL, Postman, Selenium, Renjima B L, QA Portfolio">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <!-- Background grid decoration -->
+    <div class="bg-grid"></div>
+    <div class="bg-gradient-glow"></div>
+
+    <!-- Floating Navbar -->
+    <header class="navbar-container">
+        <div class="navbar-wrapper container">
+            <a href="#" class="logo">
+                <span class="logo-bracket">&lt;</span>Renjima<span class="logo-highlight">.QA</span><span
+                    class="logo-bracket">/&gt;</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#about" class="nav-link active">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#qa-playground" class="nav-link">QA Playground</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link nav-btn">Get In Touch</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle light/dark theme">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+                <button class="mobile-menu-toggle" id="mobile-toggle" aria-label="Open navigation menu">
+                    <i data-lucide="menu" class="menu-open"></i>
+                    <i data-lucide="x" class="menu-close hidden"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section section" id="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="badge-fresher">
+                        <span class="badge-dot"></span> Trained QA Fresher
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="text-gradient">Renjima B L</span>
+                    </h1>
+                    <h2 class="hero-subtitle">Software Test Engineer</h2>
+                    <p class="hero-description">
+                        Detail-oriented MCA graduate with comprehensive training in manual testing, API testing, and
+                        automation toolsets. Passionate about shipping bug-free software and verifying application
+                        integrity.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">
+                            <i data-lucide="folder-git-2"></i> View My Work
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <i data-lucide="mail"></i> Contact Me
+                        </a>
+                    </div>
+                    <div class="hero-socials">
+                        <a href="mailto:renjimalawarence2000@gmail.com" class="social-link" title="Email">
+                            <i data-lucide="mail"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/renjima-lawarence" target="_blank" rel="noopener"
+                            class="social-link" title="LinkedIn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-linkedin">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                                <rect width="4" height="12" x="2" y="9" />
+                                <circle cx="4" cy="4" r="2" />
+                            </svg>
+                        </a>
+                        <a href="tel:9074946516" class="social-link" title="Phone">
+                            <i data-lucide="phone"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="qa-dashboard-mock">
+                        <div class="dashboard-header">
+                            <span class="dash-dot red"></span>
+                            <span class="dash-dot yellow"></span>
+                            <span class="dash-dot green"></span>
+                            <span class="dash-title">renjima-qa-terminal.sh</span>
+                        </div>
+                        <div class="dashboard-body">
+                            <div class="code-line"><span class="code-comment"># Initializing QA test suite
+                                    runner...</span></div>
+                            <div class="code-line"><span class="code-keyword">const</span> tester = <span
+                                    class="code-string">"Renjima B L"</span>;</div>
+                            <div class="code-line"><span class="code-keyword">const</span> skills = [<span
+                                    class="code-string">"Manual"</span>, <span class="code-string">"API"</span>, <span
+                                    class="code-string">"SQL"</span>, <span class="code-string">"Selenium"</span>];
+                            </div>
+                            <div class="code-line">&nbsp;</div>
+                            <div class="code-line"><span class="code-function">runDiagnostics</span>(skills);</div>
+                            <div class="code-line output-line success-text">&gt; SDLC & STLC Standards: COMPLIANT</div>
+                            <div class="code-line output-line success-text">&gt; API Testing (Postman/Swagger): 100%
+                                PASS</div>
+                            <div class="code-line output-line success-text">&gt; SQL Data Validation: SUCCESS (0
+                                mismatches)</div>
+                            <div class="code-line output-line warning-text">&gt; Bugs Detected: 0 critical, 0 major
+                            </div>
+                            <div class="code-line cursor-line"><span class="terminal-cursor"></span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Profile Section -->
+        <section class="about-section section" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Who I Am</span>
+                    <h2 class="section-title">Professional Profile</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-image-wrapper">
+                        <img src="assets/images/profile.jpg" alt="Renjima B L" class="about-image">
+                    </div>
+                    <div class="about-text">
+                        <p class="lead-text">
+                            I am a detail-oriented Master of Computer Applications (MCA) graduate, professionally
+                            trained in manual software testing methodologies and tools.
+                        </p>
+                        <p>
+                            During my academic and professional training, I gained practical hands-on experience by
+                            testing live web applications (such as a Sales Force Automation project in the Ice Cream
+                            Distribution domain). I am highly proficient in analyzing system requirements (SRS), writing
+                            and reviewing test cases, executing tests, maintaining RTM matrices, and bug tracking.
+                        </p>
+                        <p>
+                            My ultimate goal is to bridge the gap between developer output and user expectations by
+                            ensuring software products are reliable, scalable, and intuitive. I am looking to secure an
+                            entry-level Software Test Engineer role where I can apply my skills and contribute to
+                            product quality.
+                        </p>
+
+                        <div class="profile-card">
+                            <div class="profile-card-item">
+                                <i data-lucide="award" class="profile-icon"></i>
+                                <div>
+                                    <h4>Certified Tester</h4>
+                                    <p>Tech Masters Software Services Pvt Ltd</p>
+                                </div>
+                            </div>
+                            <div class="profile-card-item">
+                                <i data-lucide="check-circle" class="profile-icon"></i>
+                                <div>
+                                    <h4>Project-Ready</h4>
+                                    <p>Hands-on experience in SFA & E-commerce domains</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-details-card">
+                        <h3>Quick Details</h3>
+                        <ul class="details-list">
+                            <li>
+                                <span class="detail-label">Name</span>
+                                <span class="detail-value">Renjima B L</span>
+                            </li>
+                            <li>
+                                <span class="detail-label">Domain Focus</span>
+                                <span class="detail-value">Quality Assurance & Software Testing</span>
+                            </li>
+                            <li>
+                                <span class="detail-label">Training</span>
+                                <span class="detail-value">Manual + API + Automation Testing</span>
+                            </li>
+                            <li>
+                                <span class="detail-label">Email</span>
+                                <span class="detail-value"><a
+                                        href="mailto:renjimalawarence2000@gmail.com">renjimalawarence2000@gmail.com</a></span>
+                            </li>
+                            <li>
+                                <span class="detail-label">Phone</span>
+                                <span class="detail-value"><a href="tel:9074946516">+91 90749 46516</a></span>
+                            </li>
+                            <li>
+                                <span class="detail-label">Location</span>
+                                <span class="detail-value">Thiruvananthapuram, Kerala, India</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills-section section" id="skills">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">What I Do</span>
+                    <h2 class="section-title">Technical Expertise</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="skills-tabs-container">
+                    <!-- Tab Buttons -->
+                    <div class="skills-tabs-nav">
+                        <button class="tab-btn active" data-tab="qa-method">QA Methodologies</button>
+                        <button class="tab-btn" data-tab="tools-tech">Testing Tools</button>
+                        <button class="tab-btn" data-tab="languages">Languages & DBs</button>
+                    </div>
+
+                    <!-- Tab Contents -->
+                    <div class="tab-content active" id="qa-method">
+                        <div class="skills-grid">
+                            <div class="skill-card">
+                                <div class="skill-icon-wrapper">
+                                    <i data-lucide="git-branch"></i>
+                                </div>
+                                <h3>SDLC & STLC</h3>
+                                <p>Deep understanding of Software Development Life Cycle models (Waterfall, Agile/Scrum)
+                                    and Software Testing Life Cycle phases.</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon-wrapper">
+                                    <i data-lucide="layers"></i>
+                                </div>
+                                <h3>Testing Types</h3>
+                                <p>Proficient in functional, regression, sanity, smoke, integration, system, usability,
+                                    and user acceptance testing (UAT).</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon-wrapper">
+                                    <i data-lucide="clipboard-list"></i>
+                                </div>
+                                <h3>Test Artifacts</h3>
+                                <p>Adept at designing comprehensive Test Scenarios, Test Cases, Requirements
+                                    Traceability Matrix (RTM), and execution summaries.</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon-wrapper">
+                                    <i data-lucide="bug"></i>
+                                </div>
+                                <h3>Bug Life Cycle</h3>
+                                <p>Expertise in logging defects, tracking bug state transitions, performing retesting &
+                                    regression, and validating developer fixes.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="tools-tech">
+                        <div class="skills-grid">
+                            <div class="skill-card">
+                                <div class="skill-icon-wrapper">
+                                    <i data-lucide="send"></i>
+                                </div>
+                                <h3>Postman & Swagger</h3>
+                                <p>Extensive training in API testing, checking status codes, verifying response
+                                    payloads, and parsing Swagger documentation.</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon-wrapper">
+                                    <i data-lucide="terminal"></i>
+                                </div>
+                                <h3>Selenium</h3>
+                                <p>Familiarity with writing automation scripts, locating web elements, and building
+                                    automated browser test flows.</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon-wrapper">
+                                    <i data-lucide="gauge"></i>
+                                </div>
+                                <h3>JMeter & SoapUI</h3>
+                                <p>Configuring threads and scripts for performance/load testing and inspecting SOAP/REST
+                                    web services.</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon-wrapper">
+                                    <i data-lucide="kanban"></i>
+                                </div>
+                                <h3>Jira</h3>
+                                <p>Hands-on utilization of Jira for managing user stories, tracking sprints, logging
+                                    defects, and linking them to test cases.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="languages">
+                        <div class="skills-grid">
+                            <div class="skill-card">
+                                <div class="skill-icon-wrapper">
+                                    <i data-lucide="database"></i>
+                                </div>
+                                <h3>SQL (Structured Query Language)</h3>
+                                <p>Writing basic to intermediate queries (SELECT, JOINs, WHERE, GROUP BY) to validate
+                                    data in database backends.</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon-wrapper">
+                                    <i data-lucide="code-2"></i>
+                                </div>
+                                <h3>Core Java</h3>
+                                <p>Solid foundation in Object-Oriented Programming (OOP) concepts (Inheritance,
+                                    Polymorphism, Encapsulation, Abstraction) for Selenium scripts.</p>
+                            </div>
+                            <div class="skill-card">
+                                <div class="skill-icon-wrapper">
+                                    <i data-lucide="cpu"></i>
+                                </div>
+                                <h3>Python Basics</h3>
+                                <p>Understanding of Python scripting basics, control structures, and simple data
+                                    validation tasks.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects-section section" id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">My Experience</span>
+                    <h2 class="section-title">Testing Projects</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="projects-list">
+                    <!-- SFA Project -->
+                    <div class="project-item">
+                        <div class="project-meta">
+                            <span class="project-badge live">Live Project</span>
+                            <span class="project-domain"><i data-lucide="shopping-bag"></i> Ice Cream
+                                Distribution</span>
+                        </div>
+                        <h3 class="project-title">Sales Force Automation (SFA)</h3>
+                        <p class="project-lead">A comprehensive system to streamline sales reporting, freezer
+                            allocation, and distribution for a retail ice cream supplier.</p>
+
+                        <div class="project-details">
+                            <h4>Duties Performed:</h4>
+                            <ul class="project-duties">
+                                <li>Tested the <strong>Freezer Management</strong> and <strong>Report
+                                        Management</strong> modules.</li>
+                                <li>Conducted API testing using <strong>Postman</strong> and verified response
+                                    structures using <strong>Swagger</strong> specs.</li>
+                                <li>Validated data persistence in the database using backend <strong>SQL
+                                        queries</strong>.</li>
+                                <li>Authored test scripts, test scenarios, bug reports, and managed documentation.</li>
+                            </ul>
+                        </div>
+
+                        <div class="project-tags">
+                            <span class="tag">Postman</span>
+                            <span class="tag">Swagger</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">Freezer Management</span>
+                            <span class="tag">Manual Testing</span>
+                        </div>
+                    </div>
+
+                    <!-- TMCART Project -->
+                    <div class="project-item">
+                        <div class="project-meta">
+                            <span class="project-badge study">Web Application</span>
+                            <span class="project-domain"><i data-lucide="globe"></i> E-commerce Domain</span>
+                        </div>
+                        <h3 class="project-title">TMCART E-commerce Platform</h3>
+                        <p class="project-lead">A multi-vendor e-commerce store consisting of three major modules: Admin
+                            Control Panel, Vendor Interface, and Customer/User Storefront.</p>
+
+                        <div class="project-details">
+                            <h4>Duties Performed:</h4>
+                            <ul class="project-duties">
+                                <li>Thoroughly analyzed Software Requirement Specification (SRS) documentation.</li>
+                                <li>Prepared detailed Test Scenarios & Test Cases for end-to-end user journeys (Admin,
+                                    User, Vendor).</li>
+                                <li>Reviewed and refined test cases with peers to ensure maximum coverage.</li>
+                                <li>Constructed the Requirements Traceability Matrix (RTM) to map user stories to tests.
+                                </li>
+                                <li>Executed dry runs, logging functional bugs and generating final Test Reports and Bug
+                                    Reports.</li>
+                            </ul>
+                        </div>
+
+                        <div class="project-tags">
+                            <span class="tag">SRS Analysis</span>
+                            <span class="tag">RTM Matrix</span>
+                            <span class="tag">Bug Reports</span>
+                            <span class="tag">Admin/Vendor Modules</span>
+                            <span class="tag">Functional Testing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive QA Playground Section -->
+        <section class="playground-section section" id="qa-playground">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Interactive Demo</span>
+                    <h2 class="section-title">QA Tester Playground</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <p class="playground-intro text-center">
+                    Want to see how a QA Engineer thinks? Test my interactive terminal below. Execute a mock automated
+                    run, search for bugs, and generate a standard bug report!
+                </p>
+
+                <div class="playground-box">
+                    <div class="playground-controls">
+                        <button id="run-tests-btn" class="btn btn-accent"><i data-lucide="play"></i> Run Test
+                            Suite</button>
+                        <button id="reset-tests-btn" class="btn btn-outline" disabled><i data-lucide="refresh-cw"></i>
+                            Reset</button>
+                    </div>
+
+                    <div class="playground-window">
+                        <!-- Terminal Display -->
+                        <div class="terminal-display" id="qa-console">
+                            <div class="terminal-placeholder">
+                                <i data-lucide="terminal" class="terminal-large-icon"></i>
+                                <p>Click "Run Test Suite" to execute simulated test cases for "TMCART E-commerce".</p>
+                            </div>
+                        </div>
+
+                        <!-- Interactive Report Card (revealed upon bug discovery) -->
+                        <div class="bug-report-card hidden" id="bug-report-card">
+                            <div class="report-header">
+                                <span class="bug-tag-critical"><i data-lucide="alert-octagon"></i> CRITICAL BUG
+                                    LOCATED</span>
+                                <h3>Defect-ID: TMC-042</h3>
+                            </div>
+                            <div class="report-body">
+                                <div class="report-row">
+                                    <span class="report-label">Title:</span>
+                                    <span class="report-val">Checkout fails with "Internal Server Error" when applying
+                                        discount code 'SUMMER50'</span>
+                                </div>
+                                <div class="report-row">
+                                    <span class="report-label">Module:</span>
+                                    <span class="report-val">User / Cart Checkout</span>
+                                </div>
+                                <div class="report-row">
+                                    <span class="report-label">Severity:</span>
+                                    <span class="report-val text-red">High (Blocker)</span>
+                                </div>
+                                <div class="report-row">
+                                    <span class="report-label">Steps to Reproduce:</span>
+                                    <ol class="report-steps">
+                                        <li>Log into customer account and add ice cream pack to cart</li>
+                                        <li>Go to checkout page and enter coupon code 'SUMMER50'</li>
+                                        <li>Click on 'Apply' button</li>
+                                    </ol>
+                                </div>
+                                <div class="report-row">
+                                    <span class="report-label">Expected Result:</span>
+                                    <span class="report-val text-green">Discount of 50% is applied successfully to order
+                                        total.</span>
+                                </div>
+                                <div class="report-row">
+                                    <span class="report-label">Actual Result:</span>
+                                    <span class="report-val text-red">Page throws 500 Server Error; user is booted back
+                                        to empty shopping cart.</span>
+                                </div>
+                                <div class="report-row">
+                                    <span class="report-label">Tester Signature:</span>
+                                    <span class="report-val italic">Renjima B L (QA Certified)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Certifications Section -->
+        <section class="education-section section" id="education">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Qualifications</span>
+                    <h2 class="section-title">Education & Certifications</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="edu-cert-grid">
+                    <!-- Education Timeline -->
+                    <div class="edu-column">
+                        <h3 class="column-title"><i data-lucide="graduation-cap"></i> Academic Education</h3>
+                        <div class="timeline">
+                            <!-- MCA -->
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <span class="timeline-date">2023 - 2025</span>
+                                <h4 class="timeline-title">Master of Computer Applications (MCA)</h4>
+                                <p class="timeline-org">Mohandas College of Engineering And Technology Nedumangad</p>
+                                <span class="timeline-grade">CGPA: 7.6 / 10.0</span>
+                            </div>
+                            <!-- BCA -->
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <span class="timeline-date">2018 - 2021</span>
+                                <h4 class="timeline-title">Bachelor of Computer Applications (BCA)</h4>
+                                <p class="timeline-org">Kerala University</p>
+                                <span class="timeline-grade">CGPA: 6.9 / 10.0</span>
+                            </div>
+                            <!-- HSE -->
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <span class="timeline-date">Completed 2018</span>
+                                <h4 class="timeline-title">Higher Secondary Education</h4>
+                                <p class="timeline-org">G.G.H.S.S Malayinkil</p>
+                                <span class="timeline-grade">Aggregate: 79%</span>
+                            </div>
+                            <!-- SSLC -->
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <span class="timeline-date">Completed 2016</span>
+                                <h4 class="timeline-title">SSLC</h4>
+                                <p class="timeline-org">D.V.M.N.N.M.H.S.S Marannalloor</p>
+                                <span class="timeline-grade">Aggregate: 76%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Certifications & Training -->
+                    <div class="cert-column">
+                        <h3 class="column-title"><i data-lucide="bookmark-check"></i> Certifications</h3>
+
+                        <div class="cert-card">
+                            <div class="cert-icon-box">
+                                <i data-lucide="shield-check"></i>
+                            </div>
+                            <div class="cert-info">
+                                <h4>Certification in Software Testing</h4>
+                                <p class="cert-issuer">Tech Masters Software Services Pvt Ltd, Thiruvananthapuram</p>
+                                <p class="cert-desc">Rigorous practical curriculum covering manual testing
+                                    methodologies, test design, bug lifecycle, API verification, and automation scripts
+                                    integration.</p>
+                            </div>
+                        </div>
+
+                        <div class="qa-philosophy-card">
+                            <h3>QA Philosophy</h3>
+                            <blockquote>
+                                "Quality is never an accident; it is always the result of intelligent effort and
+                                thorough validation. A good tester does not just look for bugs, but validates that user
+                                experiences are seamless and secure."
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section section" id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2 class="section-title">Contact Me</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>Let's talk about Quality Assurance!</h3>
+                        <p>I am seeking full-time opportunities as an entry-level Software Test Engineer. Let me know
+                            how I can add value to your engineering and QA cycles.</p>
+
+                        <div class="contact-details-box">
+                            <div class="contact-detail-item">
+                                <div class="contact-icon">
+                                    <i data-lucide="mail"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Email</h4>
+                                    <a href="mailto:renjimalawarence2000@gmail.com">renjimalawarence2000@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-detail-item">
+                                <div class="contact-icon">
+                                    <i data-lucide="phone"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Phone / WhatsApp</h4>
+                                    <a href="tel:9074946516">+91 90749 46516</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-detail-item">
+                                <div class="contact-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="lucide lucide-linkedin">
+                                        <path
+                                            d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                                        <rect width="4" height="12" x="2" y="9" />
+                                        <circle cx="4" cy="4" r="2" />
+                                    </svg>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>LinkedIn</h4>
+                                    <a href="https://linkedin.com/in/renjima-lawarence" target="_blank"
+                                        rel="noopener">linkedin.com/in/renjima-lawarence</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-card">
+                        <form id="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" required placeholder="John Doe">
+                                <span class="error-msg" id="name-error">Please enter your name</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" name="email" required placeholder="john@example.com">
+                                <span class="error-msg" id="email-error">Please enter a valid email address</span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" required rows="5"
+                                    placeholder="Hi Renjima, we are looking for a QA Engineer..."></textarea>
+                                <span class="error-msg" id="message-error">Please enter your message</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                                <span>Send Message</span> <i data-lucide="send"></i>
+                            </button>
+                        </form>
+
+                        <div class="form-success-message hidden" id="form-success">
+                            <i data-lucide="check-circle" class="success-icon"></i>
+                            <h3>Message Sent!</h3>
+                            <p>Thank you for reaching out. I'll get back to you as soon as possible.</p>
+                            <button id="success-reset-btn" class="btn btn-outline">Send another message</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-wrapper">
+            <p class="copyright">&copy; 2026 Renjima B L. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
